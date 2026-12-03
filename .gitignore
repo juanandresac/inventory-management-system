@@ -1,4 +1,13 @@
+# Python cache
 __pycache__/
 *.pyc
+
+# Local database
 inventory.db
+
+# Environment variables
 .env
+
+# Virtual environments
+venv/
+.venv/
